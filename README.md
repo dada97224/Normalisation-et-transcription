@@ -44,6 +44,12 @@ Ouvrez [http://localhost:5173](http://localhost:5173).
 4. **Transcrire** (Whisper local par défaut, ou API OpenAI si `OPENAI_API_KEY` dans `backend/.env`).
 5. Trois ou quatre cartes sous le lecteur : un clic lance **ce même lecteur** sur la plage. Exportez l’extrait actif.
 
+## Plugin DaVinci Resolve Studio
+
+Le dossier `resolve-plugin/` contient un **Workflow Integration** (Workspace → Workflow Integrations → RepereClips) : extraits viral / intéressant / promotionnel / éducatif à partir de la transcription française, timelines 1080×1920, Smart Reframe, sous-titres, Voice Isolation, export Instagram / TikTok / Facebook / LinkedIn.
+
+Voir [resolve-plugin/README.md](resolve-plugin/README.md).
+
 ## Notes
 
 - Premier lancement de Whisper : téléchargement du modèle `large-v3` (sur RTX 3090, CUDA/NVENC sont détectés automatiquement).
