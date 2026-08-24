@@ -1,0 +1,13 @@
+backend/.venv/
+backend/data/
+backend/__pycache__/
+**/__pycache__/
+**/*.pyc
+frontend/node_modules/
+frontend/dist/
+.env
+*.wav
+*.mp4
+*.db
+.DS_Store
+.cursor/
